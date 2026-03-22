@@ -1,0 +1,42 @@
+@import "tailwindcss";
+@import "react-datepicker/dist/react-datepicker.css";
+
+@theme {
+  --font-sans: "DM Sans", system-ui, sans-serif;
+  --color-slate-950: #0a0f1a;
+  --color-emerald-500: #10b981;
+  --color-emerald-600: #059669;
+}
+
+body {
+  @apply antialiased text-slate-800 bg-slate-50;
+}
+
+/* DatePicker overrides for Tailwind */
+.react-datepicker {
+  @apply font-sans border-slate-200 rounded-xl shadow-lg;
+}
+.react-datepicker__header {
+  @apply bg-slate-50 border-slate-200 rounded-t-xl;
+}
+.react-datepicker__current-month {
+  @apply text-slate-900 font-semibold;
+}
+.react-datepicker__day-name {
+  @apply text-slate-500 font-medium;
+}
+.react-datepicker__day {
+  @apply text-slate-700 rounded-lg;
+}
+.react-datepicker__day:hover {
+  @apply bg-emerald-100;
+}
+.react-datepicker__day--selected {
+  @apply bg-emerald-600 text-white;
+}
+.react-datepicker__day--selected:hover {
+  @apply bg-emerald-700;
+}
+.react-datepicker__day--disabled {
+  @apply text-slate-300;
+}
